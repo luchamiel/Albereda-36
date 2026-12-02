@@ -2,6 +2,10 @@
 
 La más reciente, arriba. Cada una llega sola a los programas instalados la próxima vez que se abren.
 
+## 1.1.12 — 2026-12-02
+
+Servidor de la oficina (MONTAR-SERVIDOR: contraseña, arranque solo, cortafuegos de la red local, IA activada) y recuadro en Configuración; confirmación automática por proveedor de confianza; entrada automática por carpeta y correo; borradores de los modelos 303, 130, 390 y 347; IA local (Ollama) para escaneos y fotos de tickets
+
 ## 1.1.11 — 2026-11-20
 
 Revisar › Importes: debajo de cada PDF de varias hojas, un desplegable con su tabla hoja por hoja; la flecha es el resumen de ese PDF con su aviso, y lo corregido se guarda en su factura (o se pasa la suma a la fila)
