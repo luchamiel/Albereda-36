@@ -2,6 +2,10 @@
 
 La más reciente, arriba. Cada una llega sola a los programas instalados la próxima vez que se abren.
 
+## 1.1.13 — 2026-12-04
+
+Servidor de la oficina: si Ollama no tiene el modelo exacto se usa otro qwen3.5 instalado y lo avisa; el aviso dice qué modelos hay y Configuración tiene el botón «Descargar el modelo» con el porcentaje; MONTAR-SERVIDOR escribe sin tildes para que se lea bien en cualquier ventana de Windows
+
 ## 1.1.12 — 2026-12-02
 
 Servidor de la oficina (MONTAR-SERVIDOR: contraseña, arranque solo, cortafuegos de la red local, IA activada) y recuadro en Configuración; confirmación automática por proveedor de confianza; entrada automática por carpeta y correo; borradores de los modelos 303, 130, 390 y 347; IA local (Ollama) para escaneos y fotos de tickets

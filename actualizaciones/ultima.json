@@ -1,10 +1,10 @@
 {
   "formato": 1,
-  "version": "1.1.12",
-  "fecha": "2026-12-02T08:02:22.457Z",
-  "notas": "Servidor de la oficina (MONTAR-SERVIDOR: contraseña, arranque solo, cortafuegos de la red local, IA activada) y recuadro en Configuración; confirmación automática por proveedor de confianza; entrada automática por carpeta y correo; borradores de los modelos 303, 130, 390 y 347; IA local (Ollama) para escaneos y fotos de tickets",
-  "paquete": "gestion-fichas-1.1.12.gfpaq",
-  "tamano": 740543,
-  "sha256": "1b2b10b8b5e557ff4350d4ba9ccfebbb3640a64355022575cd2eda048241009a",
-  "firma": "SlPidQeZpNgoC07PAwT7MLrP8y4uEQn5GATA82Ss6xknOSocoJLmkIHFq4RIkemFKACicpAVxwIpwcImHY6+DQ=="
+  "version": "1.1.13",
+  "fecha": "2026-12-04T09:03:54.632Z",
+  "notas": "Servidor de la oficina: si Ollama no tiene el modelo exacto se usa otro qwen3.5 instalado y lo avisa; el aviso dice qué modelos hay y Configuración tiene el botón «Descargar el modelo» con el porcentaje; MONTAR-SERVIDOR escribe sin tildes para que se lea bien en cualquier ventana de Windows",
+  "paquete": "gestion-fichas-1.1.13.gfpaq",
+  "tamano": 742366,
+  "sha256": "c23af28b4b0a075ff4805e89a2bfb9c6128bee42bb2244b39b53fd80f904efed",
+  "firma": "3H3t5odgikdr5NgnIGj5GOo38Iuxcc0ourihOaLM/+jVovpU/oK52zB7XbrT7pOtk2KF0lFCLPWJxvZyJQWQAA=="
 }
